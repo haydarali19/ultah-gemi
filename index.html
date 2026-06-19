@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Gemi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,600;1,700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <div class="petal-layer" aria-hidden="true"></div>
+  <div class="celebration-layer" id="celebration-layer" aria-hidden="true"></div>
+  <audio id="bg-music" preload="none"></audio>
+  <div class="floating-audio" aria-live="polite">
+    <button class="audio-icon-button" id="audio-toggle" type="button" aria-label="Putar atau pause lagu">
+      <span id="audio-toggle-icon">▶</span>
+    </button>
+    <button class="audio-icon-button" id="audio-next" type="button" aria-label="Lagu berikutnya">
+      <span>⏭</span>
+    </button>
+    <input type="range" class="volume-slider" id="volume-slider" min="0" max="1" step="0.01" value="0.5"
+      aria-label="Volume">
+    <span class="audio-status" id="audio-status"></span>
+  </div>
+
+  <main class="site-shell">
+    <section class="hero section" id="hero">
+      <div class="hero-card">
+        <p class="eyebrow">20 Juni 2026</p>
+        <div class="tulip-corners" aria-hidden="true">
+          <span class="tulip tulip-left"></span>
+          <span class="tulip tulip-right"></span>
+        </div>
+        <h1 class="hero-title">Gemi,</h1>
+        <p class="hero-subtitle">Ini adalah hadiah penutup untuk kamu.</p>
+        <p class="hero-copy">
+          Aku nyiapin hadiah ini buat ulang tahun kamu yang ke-22.
+          Bukan hadiah berupa barang, tapi lebih ke perjalanan kecil
+          yang aku harap bisa bikin kamu senyum-senyum sendiri sambil
+          ngelakuinnya. Mungkin keliatan cringe, dan iya, ini emang
+          pertama kalinya aku bikin sesuatu kayak gini. Tapi buat kamu,
+          aku mau coba bikin sesuatu yang spesial, yang bisa
+          jadi kenangan manis buat kamu, dan semoga juga bisa bikin kamu ngerasa
+          dihargai dan disayang, karena itu yang paling aku pengen kamu rasain di
+          hari spesial kamu ini.
+        </p>
+        <div class="countdown-card">
+          <p class="countdown-label">menuju hari spesial kamu</p>
+          <div class="countdown-grid" id="countdown">
+            <div><span data-unit="days">00</span><small>hari</small></div>
+            <div><span data-unit="hours">00</span><small>jam</small></div>
+            <div><span data-unit="minutes">00</span><small>menit</small></div>
+            <div><span data-unit="seconds">00</span><small>detik</small></div>
+          </div>
+        </div>
+        <button class="primary-button" data-scroll-target="#game-world">
+          Mulai Perjalanan ->
+        </button>
+      </div>
+    </section>
+
+    <section class="section hidden" id="game-world">
+      <div class="section-heading">
+        <p class="eyebrow">Bagian 1</p>
+        <h2>Game World</h2>
+        <p>
+          Main gamenya disini dulu ya. Btw ada satu game lagi yang
+          sebenernya masih aku kerjain, dan kamu udah tau game itu. Tapi sampe hari ini 
+          belom kelar juga. Nanti aku kabarin kalau udah jadi.
+        </p>
+        <p>
+          Jadi disini ada 6 minigame yang harus kamu selesaiin satu-satu.
+          Kalau semua udah kelar, bagian-bagian lain dari hadiah ini
+          bakal kebuka.
+        </p>
+        <div class="progress-wrap">
+          <div class="progress-bar">
+            <span id="progress-fill"></span>
+          </div>
+          <p id="progress-copy">0 / 6 selesai • semua kenangan masih dikunci</p>
+        </div>
+      </div>
+
+      <div class="games-grid" id="games-grid"></div>
+    </section>
+
+    <section class="section hidden" id="certificate-section">
+      <div class="section-heading">
+        <p class="eyebrow">Bagian 2</p>
+        <h2>Sertifikat</h2>
+        <p>Semua tantangan kecilnya berhasil kamu lewatin.</p>
+      </div>
+
+      <div class="certificate-card">
+        <div class="certificate-ornament top"></div>
+        <p class="certificate-mark">Sertifikat</p>
+        <p class="certificate-label">Diberikan kepada:</p>
+        <h3>Gemi</h3>
+        <p class="certificate-copy">
+          Atas keberhasilannya menyelesaikan semua tantangan kecil ini dengan
+          sabar, manis, dan senyum yang lucu.
+        </p>
+        <p class="certificate-copy">
+          Dengan ini kamu resmi menyandang gelar:
+        </p>
+        <p class="certificate-title">Pacar Paling Manis dan Keren</p>
+        <p class="certificate-sign">Ditandatangani dengan sepenuh hati,</p>
+        <p class="certificate-name">Dul</p>
+        <p class="certificate-date">20 Juni 2026</p>
+        <div class="certificate-actions">
+          <button class="primary-button" data-scroll-target="#timeline">
+            Lihat Kenangan Kita ->
+          </button>
+          <button class="secondary-button" id="celebrate-again">
+            Hujanin Tulip
+          </button>
+        </div>
+        <div class="certificate-ornament bottom"></div>
+      </div>
+    </section>
+
+    <section class="section hidden" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow">Bagian 3</p>
+        <h2>Kenangan Kita</h2>
+        <p>Mungkin udah cukup kita fun-fun nya. Sekarang coba mulai romantis kali yaaa.</p>
+      </div>
+      <div class="timeline-list" id="timeline-list"></div>
+    </section>
+
+    <section class="section hidden" id="photo-dump">
+      <div class="section-heading">
+        <p class="eyebrow">Bagian 4</p>
+        <h2>Dump</h2>
+        <p>
+          Ini 6 foto kamu yang paling aku suka. Padahal jujur, aku suka 
+          semua foto kamu, tapi cuma bisa masuk 6. Milihnya aja sampe 
+          3 hari 3 malem karena semuanya lucu dan cantik-cantik.
+        </p>
+      </div>
+      <div class="photo-grid" id="photo-grid"></div>
+    </section>
+
+    <section class="section hidden" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">Bagian 5</p>
+        <h2>Surat</h2>
+        <p>Bagian yang paling serius, dan paling jujur.</p>
+      </div>
+      <article class="letter-paper">
+        <div class="letter-tulip top"></div>
+        <div class="letter-content">
+          <p>Gemi,</p>
+          <p>
+            Jujur, aku nggak tau cara nulis surat yang bener itu gimana. Ini pertama
+            kalinya aku nyoba, dan mungkin hasilnya jauh dari sempurna. Tapi justru karena
+            itu, aku mau kamu tau kalau setiap kata disini aku tulis dengan seserius mungkin
+            dan sejujur mungkin.
+          </p>
+          <p>Selamat ulang tahun yang ke-22 sayangg!!!</p>
+          <p>
+            Kalau dipikir-pikir, lucu banget cara kita bisa sampe di titik ini. Dari Roblox,
+            dari obrolan yang awalnya nggak ada maksud apa-apa, sampai akhirnya jadi momen-momen
+            yang sekarang susah banget buat aku lupain. Dan yang paling bikin aku heran, hal yang
+            paling aku inget selama yang udah kita jalanin bukan tempatnya atau acaranya, tapi
+            gimana rasanya waktu kamu ada di sebelah aku.
+          </p>
+          <p>
+            Kamu juga pelan-pelan ngubah aku, dalam hal-hal yang mungkin kamu sendiri
+            nggak sadar. Dan aku nggak akan pernah bisa jelasin itu dengan kata-kata yang cukup.
+          </p>
+          <p>
+            Ada hari-hari yang nggak selalu gampang. Tapi setiap kali kita balik lagi dan milih
+            buat tetap saling ngerti, aku selalu ngerasa, oh, ini worth it. Kamu worth it.
+          </p>
+          <p>
+            Aku nggak tau semua yang ada di depan bakal kayak gimana. Tapi yang aku tau,
+            masih banyak hal yang mau aku jalanin bareng sama kamu. Masih banyak wishlist
+            yang pengen aku centang sama kamu. Masih banyak hari yang pengen aku rayain sama kamu.
+          </p>
+          <p>Makasih udah jadi kamu.</p>
+          <p>Makasih udah ada.</p>
+          <p>Makasih udah milih buat tetap di sini.</p>
+          <p>Selamat ulang tahun, Gemi.</p>
+          <p>- Dul</p>
+        </div>
+        <div class="letter-tulip bottom"></div>
+      </article>
+    </section>
+
+    <section class="section hidden closing-section" id="closing">
+      <div class="closing-visual">
+        <div class="big-tulip" aria-hidden="true"></div>
+        <h2>Happy 22nd Birthday, Gemi.</h2>
+        <p>dari Dul, dengan sepenuh hati.</p>
+        <small>
+          dan ini baru satu dari banyak hal kecil yang masih pengen aku
+          bikin buat kamu.
+        </small>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="game-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true">
+      <button class="modal-close" data-close-modal aria-label="Tutup modal">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <div class="toast-area" id="toast-area" aria-live="polite"></div>
+
+  <template id="game-card-template">
+    <article class="game-card">
+      <div class="game-card-top">
+        <span class="game-number"></span>
+        <span class="game-status"></span>
+      </div>
+      <h3></h3>
+      <p class="game-description"></p>
+      <button class="secondary-button game-open">Buka Tantangan</button>
+    </article>
+  </template>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
